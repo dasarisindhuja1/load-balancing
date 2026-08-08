@@ -3,7 +3,7 @@ Java Load Balancer
 This lightweight Java load balancer forwards HTTP requests to backend services using either `round_robin` or `random` algorithms.
 
 Configuration
-- `lb-config.properties` (in `src/main/resources`) contains:
+- `config.properties` (in `src/main/resources`) contains:
   - `algorithm=round_robin` or `random`
   - `backends=backend1:7070,backend2:7070,...`
 
